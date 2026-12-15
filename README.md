@@ -62,6 +62,7 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 - [Over-Engineered?](https://gruz0.github.io/over-engineered/?utm_source=github&utm_medium=profile&utm_campaign=readme) — Scores how over-engineered your tech stack is, from 0 to 100.
 - [Post or No](https://gruz0.github.io/post-or-no/?utm_source=github&utm_medium=profile&utm_campaign=readme) — A hype machine for the post you are scared to publish.
 - [Founder Fortune Cookie](https://gruz0.github.io/founder-fortune-cookie/?utm_source=github&utm_medium=profile&utm_campaign=readme) — One shared startup fortune a day.
+- [Faviconka](https://gruz0.github.io/faviconka/?utm_source=github&utm_medium=profile&utm_campaign=readme) — Turns one SVG into every favicon file a site needs, plus the HTML tags to paste.
 
 ## Recent articles
 
