@@ -69,6 +69,8 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 <!-- BLOG-POST-LIST:START -->
 <!-- Generated from https://alexkadyrov.com/feed.xml by .github/workflows/update-articles.yml — edits between these markers are overwritten. -->
 
+- [When a Software Rewrite Is Worth It — and When It’s Just Ego](https://alexkadyrov.com/articles/when-a-software-rewrite-is-worth-it?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
+- [Forward Deployed Engineer vs Solutions Engineer: Where the Two Roles Split](https://alexkadyrov.com/articles/forward-deployed-engineer-vs-solutions-engineer?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [I Cross-Posted to Medium With a Canonical Link, and Google Picked Medium Anyway](https://alexkadyrov.com/articles/i-cross-posted-to-medium-and-google-picked-medium?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [How to Move a Next.js Site to Cloudflare for Free: Static Export, Workers, and Every Gotcha I Hit](https://alexkadyrov.com/articles/how-to-move-a-nextjs-site-to-cloudflare-for-free?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [How I Lost All My SEO Traffic by “Forgetting” About My Website](https://alexkadyrov.com/articles/how-to-lose-all-your-seo-traffic-by-forgetting-your-website?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
@@ -77,7 +79,5 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 - [What Technical Due Diligence Actually Checks Before an Investment or Acquisition](https://alexkadyrov.com/articles/what-technical-due-diligence-actually-checks?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
 - [When to Build an Internal Tool Instead of Living in a Spreadsheet](https://alexkadyrov.com/articles/when-to-build-an-internal-tool-instead-of-a-spreadsheet?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
 - [How to Become a Forward Deployed Engineer (I Did It Before the Title Existed)](https://alexkadyrov.com/articles/how-to-become-a-forward-deployed-engineer?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
-- [When to Stop Building and Start Showing It to People](https://alexkadyrov.com/articles/when-to-stop-building-and-start-showing-it-to-people?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
-- [How to Get Feedback That’s Actually Useful](https://alexkadyrov.com/articles/how-to-get-feedback-thats-actually-useful?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
 
 <!-- BLOG-POST-LIST:END -->
