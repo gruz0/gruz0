@@ -69,6 +69,7 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 <!-- BLOG-POST-LIST:START -->
 <!-- Generated from https://alexkadyrov.com/feed.xml by .github/workflows/update-articles.yml — edits between these markers are overwritten. -->
 
+- [Why Every Small App on My Site Now Gets Its Own Repo](https://alexkadyrov.com/articles/why-every-small-app-on-my-site-gets-its-own-repo?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [I Renamed My Product Twice. Here’s What Each Rename Broke](https://alexkadyrov.com/articles/i-renamed-my-product-twice-what-each-rename-broke?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [My Personal Learning Plan to Get Better at AI, LLMs and Agentic Workflows](https://alexkadyrov.com/articles/my-learning-plan-for-ai-llms-and-agentic-workflows?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [When a Software Rewrite Is Worth It — and When It’s Just Ego](https://alexkadyrov.com/articles/when-a-software-rewrite-is-worth-it?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
@@ -78,6 +79,5 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 - [How I Lost All My SEO Traffic by “Forgetting” About My Website](https://alexkadyrov.com/articles/how-to-lose-all-your-seo-traffic-by-forgetting-your-website?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [What an AI Feature Actually Costs to Run in Production](https://alexkadyrov.com/articles/what-an-ai-feature-actually-costs-to-run-in-production?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
 - [What Does a Forward Deployed Engineer Earn? The Numbers and Why They Mislead](https://alexkadyrov.com/articles/forward-deployed-engineer-salary?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
-- [What Technical Due Diligence Actually Checks Before an Investment or Acquisition](https://alexkadyrov.com/articles/what-technical-due-diligence-actually-checks?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
 
 <!-- BLOG-POST-LIST:END -->
