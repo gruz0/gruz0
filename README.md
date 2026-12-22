@@ -69,6 +69,7 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 <!-- BLOG-POST-LIST:START -->
 <!-- Generated from https://alexkadyrov.com/feed.xml by .github/workflows/update-articles.yml — edits between these markers are overwritten. -->
 
+- [How to Write a Cold LinkedIn Message in Three Sentences](https://alexkadyrov.com/articles/how-to-write-a-cold-linkedin-message-in-three-sentences?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [Why Every Small App on My Site Now Gets Its Own Repo](https://alexkadyrov.com/articles/why-every-small-app-on-my-site-gets-its-own-repo?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [I Renamed My Product Twice. Here’s What Each Rename Broke](https://alexkadyrov.com/articles/i-renamed-my-product-twice-what-each-rename-broke?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [My Personal Learning Plan to Get Better at AI, LLMs and Agentic Workflows](https://alexkadyrov.com/articles/my-learning-plan-for-ai-llms-and-agentic-workflows?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
@@ -78,6 +79,5 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 - [How to Move a Next.js Site to Cloudflare for Free: Static Export, Workers, and Every Gotcha I Hit](https://alexkadyrov.com/articles/how-to-move-a-nextjs-site-to-cloudflare-for-free?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [How I Lost All My SEO Traffic by “Forgetting” About My Website](https://alexkadyrov.com/articles/how-to-lose-all-your-seo-traffic-by-forgetting-your-website?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [What an AI Feature Actually Costs to Run in Production](https://alexkadyrov.com/articles/what-an-ai-feature-actually-costs-to-run-in-production?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
-- [What Does a Forward Deployed Engineer Earn? The Numbers and Why They Mislead](https://alexkadyrov.com/articles/forward-deployed-engineer-salary?utm_source=github&utm_medium=profile&utm_campaign=readme) — Jul 2026
 
 <!-- BLOG-POST-LIST:END -->
