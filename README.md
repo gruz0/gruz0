@@ -69,6 +69,7 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 <!-- BLOG-POST-LIST:START -->
 <!-- Generated from https://alexkadyrov.com/feed.xml by .github/workflows/update-articles.yml — edits between these markers are overwritten. -->
 
+- [My Menu Had Eight Service Pages in It. Google Saw None of Them](https://alexkadyrov.com/articles/shadcn-navigation-menu-links-google-cant-see?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [The Website Launch Checklist I Wish I’d Run: Everything That Broke After My Site Went Live](https://alexkadyrov.com/articles/the-website-launch-checklist-i-wish-id-run?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [How to Write a Cold LinkedIn Message in Three Sentences](https://alexkadyrov.com/articles/how-to-write-a-cold-linkedin-message-in-three-sentences?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [Why Every Small App on My Site Now Gets Its Own Repo](https://alexkadyrov.com/articles/why-every-small-app-on-my-site-gets-its-own-repo?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
@@ -78,6 +79,5 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 - [Forward Deployed Engineer vs Solutions Engineer: Where the Two Roles Split](https://alexkadyrov.com/articles/forward-deployed-engineer-vs-solutions-engineer?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [I Cross-Posted to Medium With a Canonical Link, and Google Picked Medium Anyway](https://alexkadyrov.com/articles/i-cross-posted-to-medium-and-google-picked-medium?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [How to Move a Next.js Site to Cloudflare for Free: Static Export, Workers, and Every Gotcha I Hit](https://alexkadyrov.com/articles/how-to-move-a-nextjs-site-to-cloudflare-for-free?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
-- [How I Lost All My SEO Traffic by “Forgetting” About My Website](https://alexkadyrov.com/articles/how-to-lose-all-your-seo-traffic-by-forgetting-your-website?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 
 <!-- BLOG-POST-LIST:END -->
