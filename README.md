@@ -69,6 +69,7 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 <!-- BLOG-POST-LIST:START -->
 <!-- Generated from https://alexkadyrov.com/feed.xml by .github/workflows/update-articles.yml — edits between these markers are overwritten. -->
 
+- [My Coding Agent Can’t Push to Production. Here’s How We Work](https://alexkadyrov.com/articles/my-coding-agent-cant-push-to-production?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [My GitHub Token Sat in Plain Text for Ten Months. I Knew](https://alexkadyrov.com/articles/my-github-token-sat-in-plain-text-for-ten-months?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [I Livestreamed My Coding Agents. My PC Couldn’t Keep Up](https://alexkadyrov.com/articles/i-livestreamed-my-coding-agents-and-my-pc-couldnt-keep-up?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [What a Forward Deployed Engineer Job Description Should Actually Say](https://alexkadyrov.com/articles/forward-deployed-engineer-job-description?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
@@ -78,6 +79,5 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 - [Why Every Small App on My Site Now Gets Its Own Repo](https://alexkadyrov.com/articles/why-every-small-app-on-my-site-gets-its-own-repo?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [I Renamed My Product Twice. Here’s What Each Rename Broke](https://alexkadyrov.com/articles/i-renamed-my-product-twice-what-each-rename-broke?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [My Personal Learning Plan to Get Better at AI, LLMs and Agentic Workflows](https://alexkadyrov.com/articles/my-learning-plan-for-ai-llms-and-agentic-workflows?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
-- [When a Software Rewrite Is Worth It — and When It’s Just Ego](https://alexkadyrov.com/articles/when-a-software-rewrite-is-worth-it?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 
 <!-- BLOG-POST-LIST:END -->
