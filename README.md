@@ -69,6 +69,8 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 <!-- BLOG-POST-LIST:START -->
 <!-- Generated from https://alexkadyrov.com/feed.xml by .github/workflows/update-articles.yml — edits between these markers are overwritten. -->
 
+- [I Wrote 38 Articles in Three Months and Left 27 of Them Half-Shared](https://alexkadyrov.com/articles/i-wrote-38-articles-and-left-27-half-shared?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
+- [My Second Livestream Had 76 Minutes of Silence](https://alexkadyrov.com/articles/my-second-livestream-had-76-minutes-of-silence?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [My Coding Agent Can’t Push to Production. Here’s How We Work](https://alexkadyrov.com/articles/my-coding-agent-cant-push-to-production?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [My GitHub Token Sat in Plain Text for Ten Months. I Knew](https://alexkadyrov.com/articles/my-github-token-sat-in-plain-text-for-ten-months?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [I Livestreamed My Coding Agents. My PC Couldn’t Keep Up](https://alexkadyrov.com/articles/i-livestreamed-my-coding-agents-and-my-pc-couldnt-keep-up?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
@@ -77,7 +79,5 @@ Free, browser-only, no sign-up. Nothing you enter leaves your browser.
 - [The Website Launch Checklist I Wish I’d Run: Everything That Broke After My Site Went Live](https://alexkadyrov.com/articles/the-website-launch-checklist-i-wish-id-run?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [How to Write a Cold LinkedIn Message in Three Sentences](https://alexkadyrov.com/articles/how-to-write-a-cold-linkedin-message-in-three-sentences?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 - [Why Every Small App on My Site Now Gets Its Own Repo](https://alexkadyrov.com/articles/why-every-small-app-on-my-site-gets-its-own-repo?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
-- [I Renamed My Product Twice. Here’s What Each Rename Broke](https://alexkadyrov.com/articles/i-renamed-my-product-twice-what-each-rename-broke?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
-- [My Personal Learning Plan to Get Better at AI, LLMs and Agentic Workflows](https://alexkadyrov.com/articles/my-learning-plan-for-ai-llms-and-agentic-workflows?utm_source=github&utm_medium=profile&utm_campaign=readme) — Dec 2026
 
 <!-- BLOG-POST-LIST:END -->
